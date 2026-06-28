@@ -1,0 +1,6 @@
+{
+    "path": "/Users/your/path/to/your/folder_where_you_want_to_sort_the_pdfs",
+    "courses": [
+      { "keyword": "example", "folder": "example" }
+    ]
+  }
